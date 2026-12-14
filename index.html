@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CommunityHub — Naye Posts Padhein aur Submit Karein</title>
+  <meta name="description" content="Ek modern community platform jahan users apne posts submit kar sakte hain aur approved posts yahan padhe ja sakte hain." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="brand">CommunityHub</a>
+    <nav class="nav-actions">
+      <a href="index.html" class="nav-link">Feed</a>
+      <a href="submit.html" class="btn-primary">+ Submit Post</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero-strip">
+      <h1>Community Posts</h1>
+      <p>Naye topics explore karein ya apna khud ka post submit karein.</p>
+    </section>
+
+    <section class="filter-bar" aria-label="Categories">
+      <button class="chip active" data-cat="all">All</button>
+      <button class="chip" data-cat="Stories">Stories</button>
+      <button class="chip" data-cat="Guides">Guides</button>
+      <button class="chip" data-cat="Tech">Tech</button>
+    </section>
+
+    <section id="feed" class="post-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 CommunityHub</span>
+    <span><a href="submit.html" class="nav-link">Post Submit Karein</a></span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post Submit Karein — CommunityHub</title>
+  <meta name="description" content="Apna original post likhein aur review ke liye submit karein." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="brand">CommunityHub</a>
+    <nav class="nav-actions">
+      <a href="index.html" class="nav-link">Feed</a>
+      <a href="submit.html" class="btn-primary">+ Submit Post</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero-strip">
+      <h1>Naya Post Submit Karein</h1>
+      <p>Apna post bhejein. Approval ke baad ye feed mein dikhai dega.</p>
+    </section>
+
+    <section class="form-box">
+      <div class="form-group">
+        <label for="postTitle">Post Title</label>
+        <input id="postTitle" name="title" type="text" class="form-control" placeholder="Jaise: Morning Routine ke Fayde" required />
+      </div>
+
+      <div class="form-group">
+        <label for="postCategory">Category</label>
+        <select id="postCategory" name="category" class="form-control">
+          <option value="Stories">Stories</option>
+          <option value="Guides">Guides</option>
+          <option value="Tech">Tech</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="postAuthor">Aapka Naam</label>
+        <input id="postAuthor" name="author" type="text" class="form-control" placeholder="Aapka naam ya display name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="postContent">Post Content</label>
+        <textarea id="postContent" name="content" class="form-control" placeholder="Yahan apna poora post likhein..." required></textarea>
+      </div>
+
+      <button id="submitPostBtn" type="button" class="btn-primary">Post Submit Karein</button>
+      <p id="submitStatus" class="meta" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 CommunityHub</span>
+    <span><a href="index.html" class="nav-link">Wapas Feed Par Jayein</a></span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
